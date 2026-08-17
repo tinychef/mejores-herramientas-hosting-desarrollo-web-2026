@@ -1,5 +1,7 @@
 # Hosting, dominios e infraestructura para desarrolladores: la guía sin vueltas (2026)
 
+![Comparativa 2026 — TonyCiencia](banner.png)
+
 Registrar un dominio, hostear un sitio y correr cómputo pesado son tres capas distintas del mismo stack, pero la mayoría de la gente las busca todas bajo la misma palabra: "hosting". Un blog en WordPress no necesita lo mismo que una app JAMstack con deploys automáticos, y ninguna de las dos se parece en nada a rentar GPUs para entrenar un modelo. Esta guía separa las capas para que no termines pagando de más por algo que no ibas a usar, o peor, eligiendo algo que se te va a quedar corto en tres meses.
 
 ## Comparativa rápida
